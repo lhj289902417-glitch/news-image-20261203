@@ -1,0 +1,6 @@
+__pycache__/
+transcripts.tar.gz
+muse-usage.jsonl
+prompt.txt
+render.py
+*-kit/
